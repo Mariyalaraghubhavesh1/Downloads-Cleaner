@@ -2,6 +2,9 @@
 
 A safe, preview-first Python utility that organizes a chosen folder into file-type categories. It never deletes files.
 
+## Portfolio overview
+See [PORTFOLIO.md](PORTFOLIO.md) for the complete five-project portfolio and live demo links.
+
 ## Features
 - Preview planned moves before changing anything
 - Categorize common documents, images, archives, audio, video and code files
