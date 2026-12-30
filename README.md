@@ -1,14 +1,13 @@
 # Downloads Cleaner
 
-A safe, preview-first Python utility that organizes a chosen folder into file-type categories. It never deletes files.
+[![Tests](https://github.com/Mariyalaraghubhavesh1/Downloads-Cleaner/actions/workflows/tests.yml/badge.svg)](https://github.com/Mariyalaraghubhavesh1/Downloads-Cleaner/actions/workflows/tests.yml) · [MIT License](LICENSE)
 
-## Portfolio overview
-See [PORTFOLIO.md](PORTFOLIO.md) for the complete five-project portfolio and live demo links.
+A safe, preview-first Python utility that organizes a chosen folder into file-type categories. It never deletes files.
 
 ## Features
 - Preview planned moves before changing anything
-- Categorize common documents, images, archives, audio, video and code files
-- Avoid overwriting by generating a unique destination name
+- Categorize documents, images, archives, audio, video, and code files
+- Avoid overwriting by generating unique destination names
 - Ignore folders and leave unknown extensions in an **Other** category
 
 ## Run locally
@@ -20,18 +19,23 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Choose your Downloads folder, scan it, review the plan, then select **Organize files**. This app is intentionally local-first because a hosted app cannot safely organize files on your personal device.
+Choose your Downloads folder, scan it, review the plan, then select **Organize files**.
+
+**Why this app is local-first:** a hosted server cannot safely access or organize files in your personal device's Downloads folder. Run it on your own computer to use it with local files.
 
 ## Tests
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 ## Screenshots
-Run the app locally and add genuine screenshots to `screenshots/`. No sample screenshot is presented as a real app capture.
+See [screenshots/README.md](screenshots/README.md) for guidance on capturing the local app. No mock screenshot is presented as a real capture.
 
 ## Stack
 Python · pathlib · Streamlit · pytest
 
+## Portfolio overview
+See [PORTFOLIO.md](PORTFOLIO.md) for the five-project utility portfolio.
+
 ## License
-MIT
+Distributed under the [MIT License](LICENSE).
