@@ -1,1 +1,1 @@
-Add genuine screenshots of the running application here. Suggested: home.png, workflow.png, result.png.
+Add genuine screenshots captured from the running application here. Suggested: folder selection, preview table, and completed organization result.
